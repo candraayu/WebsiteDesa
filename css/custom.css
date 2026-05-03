@@ -1,0 +1,30 @@
+/* Sidebar tetap di kiri */
+#sidebar-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh; /* 100% tinggi layar */
+    width: 250px;
+    z-index: 1030;
+    overflow-y: auto;
+}
+
+/* Top navbar tetap di atas */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 250px; /* sesuai sidebar */
+    right: 0;
+    height: 56px;
+    z-index: 1040;
+    background-color: #f8f9fa;
+}
+
+/* Wrapper konten agar tidak tertutup sidebar dan navbar */
+#page-content-wrapper {
+    margin-left: 250px;  /* menghindari tertutup sidebar */
+    margin-top: 56px;    /* menghindari tertutup navbar */
+    padding: 20px;
+    min-height: 100vh;
+    background-color: #fff;
+}
